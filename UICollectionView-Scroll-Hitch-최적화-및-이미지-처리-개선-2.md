@@ -168,4 +168,4 @@ https://github.com/user-attachments/assets/c153adf2-83a1-4a96-9370-ce7671d91566
 CPU Usage를 확인해보면 CPU 사용량 또한 감소한 것을 확인할 수 있었습니다.<br>
 
 ![image](https://github.com/user-attachments/assets/116d5694-7a0a-4b33-85f5-33691e6f264a)
-결과적으로 hitch ratio를 16.67ms로 개선할 수 있었습니다.
+결과적으로 hitch ratio를 16.67ms로 유지하면서도 이미지를 빠르게 보여줄 수 있게 되었습니다.
