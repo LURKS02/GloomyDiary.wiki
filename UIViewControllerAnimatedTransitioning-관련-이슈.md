@@ -35,6 +35,7 @@ NavigationController의 presentingViewController를 찍어보면 다음과 같�
 [definesPresentationContext 공식 문서](https://developer.apple.com/documentation/uikit/uiviewcontroller/1621456-definespresentationcontext)<br>
 
 위 내용에 따라, definesPresentationContext 설정이 true인 ViewController 상에서 present가 실행되도록 설정할 수 있습니다.<br>
+
 <img src="https://github.com/user-attachments/assets/5b71ed44-bb0b-4063-9f7d-f04851ffc9c0" width=500>
 
 설정 후 다시 실행하면 presentingViewController가 HomeViewController로 설정된 것을 확인할 수 있습니다.<br>
