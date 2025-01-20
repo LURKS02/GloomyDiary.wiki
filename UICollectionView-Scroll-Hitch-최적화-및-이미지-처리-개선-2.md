@@ -155,8 +155,8 @@ https://github.com/user-attachments/assets/c153adf2-83a1-4a96-9370-ce7671d91566
 |-|-|-|
 |<img src="https://github.com/user-attachments/assets/f99b695f-9d39-4aa8-a0f3-b4d7d157abc7" width=500>|<img src="https://github.com/user-attachments/assets/8c1e626f-24cc-4bdb-98d1-cade2f835572" width=500>|<img src="https://github.com/user-attachments/assets/2f1ba820-ac14-40ca-8edb-a15ead91e44f" width=500>|
 
-각 경우의 메모리를 비교해보면, 이미지를 직접 다운샘플링하여 가져올 경우 최대 70MB까지 메모리가 튀는 것을 확인할 수 있습니다.<br>
-디스크에 있는 썸네일 이미지를 사용할 경우 메모리는 최대 35MB로 유지됩니다.<br>
+각 경우의 메모리를 비교해보면, 원본 이미지를 다운샘플링하여 가져올 경우 최대 70MB까지 메모리가 튀는 것을 확인할 수 있습니다.<br>
+디스크에 있는 최적화된 썸네일 이미지를 사용할 경우 메모리는 최대 35MB로 유지됩니다.<br>
 이미지 캐시를 사용하면 스크롤 시 사용하는 메모리는 평균 28MB로 더 낮은 수준에서 유지됩니다. 스크롤을 계속 하더라도 totalCostLimit을 정해두었기 때문에 메모리가 일정하게 유지되는 모습을 확인할 수 있었습니다.<br>
 
 #### 매번 다운샘플링을 진행한 경우
