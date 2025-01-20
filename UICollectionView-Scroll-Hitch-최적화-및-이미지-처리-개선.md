@@ -134,13 +134,13 @@ https://github.com/user-attachments/assets/9c96e10f-d3f0-4466-837d-15c682d33011
 
 따라서 유저가 등록한 사진을 어떤 식으로 저장할지 고민하게 되었고 결과적으로는 JPEG와 HEIC 두 가지 형태를 고려하게 되었습니다.<br>
 
-<img width="200" alt="스크린샷 2025-01-15 오후 4 50 21" src="https://github.com/user-attachments/assets/1eb8a39c-fc0a-4dc7-92af-dc87921cb47c" />
-<img width="200" alt="스크린샷 2025-01-15 오후 4 50 19" src="https://github.com/user-attachments/assets/97ef182d-0111-4e0d-ac1f-2071f49636af" />
+<img width="200" alt="스크린샷 2025-01-15 오후 4 50 21" src="https://github.com/user-attachments/assets/bb1687fd-ca11-4dfe-b4d6-4f61367fff9a" />
+<img width="200" alt="스크린샷 2025-01-15 오후 4 50 19" src="https://github.com/user-attachments/assets/1f537491-3c3c-47c4-9266-4cc63898da3f" />
 
 동일한 이미지 데이터를 JPEG와 HEIC으로 압축한 결과를 다음과 같이 비교해보았습니다.<br>
 
-<img width="200" alt="스크린샷 2025-01-15 오후 6 03 55" src="https://github.com/user-attachments/assets/9a2ebe7f-08db-4606-a619-1b5ceddd3a4d" />
-<img width="200" alt="스크린샷 2025-01-15 오후 6 39 20" src="https://github.com/user-attachments/assets/addaa04b-170e-4a3c-b912-61518a5efd6b" />
+<img width="200" alt="스크린샷 2025-01-15 오후 6 03 55" src="https://github.com/user-attachments/assets/1cb45a2a-6289-47db-a43e-cc2975c8f9b4" />
+<img width="200" alt="스크린샷 2025-01-15 오후 6 39 20" src="https://github.com/user-attachments/assets/249db9ea-e126-4814-910f-dc4c01c77c1f" />
 
 994개의 이미지 데이터에 대해 동일한 품질로 압축을 진행했을 때, JPEG / HEIC 에 따른 차이는 다음과 같았습니다.<br>
 
@@ -148,7 +148,7 @@ https://github.com/user-attachments/assets/9c96e10f-d3f0-4466-837d-15c682d33011
 
 고해상도 이미지의 경우 여전히 용량이 크기 때문에 최대 디바이스 크기만큼 리사이징하여 저장하기로 하였습니다.<br>
 
-<img width="200" alt="스크린샷 2025-01-15 오후 9 25 41" src="https://github.com/user-attachments/assets/c456fdda-0e93-471a-92ff-e762482889c8" />
+<img width="200" alt="스크린샷 2025-01-15 오후 9 25 41" src="https://github.com/user-attachments/assets/bad24eab-e208-4c1f-8c08-56984b55a98e" />
 
 동일한 이미지에 대해 리사이징을 진행한 결과 994개의 고해상도 이미지 데이터 용량을 약 200MB로 줄일 수 있었습니다.<br>
 
