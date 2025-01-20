@@ -73,6 +73,7 @@ class Cache<Key: Hashable, Value> {
 Cache는 내부적으로 LinkedList 형태로, LRU 정책에 따라 관리되도록 구현하였습니다.<br>
 또한 totalCostLimit를 두어 캐시할 수 있는 최대 용량을 정의하였습니다.<br>
 Cache의 Key는 이미지의 ID(UUID)로 설정하여 사용하였습니다.<br>
+로직 검증은 XCTest로 캐시 관련 테스트 코드를 작성하여 확인하였습니다.<br>
 
 <br>
 
