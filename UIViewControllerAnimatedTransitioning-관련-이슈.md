@@ -2,6 +2,23 @@
 
 화면 전환 Transition 수행 도중 발생한 문제입니다.<br>
 
+```mermaid
+flowchart LR
+
+subgraph TabBarController
+subgraph viewControllers
+HomeViewController["HomeViewController (selected)"]
+HistoryViewController
+end
+end
+
+subgraph NavigationController
+StartCounselingViewController
+end
+
+HomeViewController --present--> NavigationController
+```
+
 현재 뷰 계층 구조는 TabBarController위에 HomeViewController가 존재하고,<br>
 HomeViewController에서 NavigationController로 감싸진 StartCounselingViewController를 present하고 있으며<br>
 네비게이션 push를 통해 ResultViewController까지 이동하여 ResultViewController에서 홈 버튼을 누르면 present 되었던 NavigationController가 dismiss 되는 구조입니다.<br>
