@@ -14,9 +14,13 @@ end
 
 subgraph NavigationController
 StartCounselingViewController
+ResultViewController
+StartCounselingViewController -.-> ViewControllers[...]
+ViewControllers -.-> ResultViewController
 end
 
 HomeViewController --present--> NavigationController
+ResultViewController --dismiss-->HomeViewController
 ```
 
 현재 뷰 계층 구조는 TabBarController위에 HomeViewController가 존재하고,<br>
