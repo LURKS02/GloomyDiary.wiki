@@ -67,5 +67,5 @@ NavigationController의 presentingViewController를 찍어보면 다음과 같�
 
 dismiss가 발생할 때는 transitionContext 내의 to를 key로 가지는 뷰에 접근할 수 없는 문제가 있습니다.<br>
 (dismiss의 경우, 목적지 뷰는 움직이지 않고 present 되었던 뷰만 움직이기 때문에 context에서 제공하지 않는 것으로 예상됩니다.)<br>
-
+따라서 목적지 viewController의 뷰를 직접 조작한 뒤, 기존의 superview에 다시 추가해주는 방법을 사용했습니다.<br>
 
