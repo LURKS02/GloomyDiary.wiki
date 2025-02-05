@@ -45,7 +45,7 @@ enum Action: Equatable {
 ```
 처음에는 Action에 모든 케이스를 정의하였고, 뷰에서 보내는 액션과 이펙트에서 발생하는 액션이 구분되지 않아 불편하다는 생각이 들었습니다. <br>
 
-https://channel.io/ko/blog/articles/416ea23e
+[[채널톡 블로그 - Swift Composable Architecture 를 도입하며 겪었던 문제와 해결법]](https://channel.io/ko/blog/articles/416ea23e)
 
 대안을 검색해보았고, 채널톡 팀에서 사용하신 방법대로 Action을 나눠보았습니다.<br>
 
