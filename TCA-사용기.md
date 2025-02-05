@@ -85,10 +85,10 @@ case .checkReviewRequestStatus:
         }
     }
 ```
-swift-dependencies를 활용하여 Reducer 상단에 의존성을 정의해두었고, 이를 이펙트에서 활용해 각 경우에 맞게 플로우를 정의해주었습니다.<br>
+swift-dependencies를 활용하여 의존성을 정의한 뒤, 이를 이펙트에서 활용해 각 경우에 맞게 플로우를 정의해주었습니다.<br>
 TCA는 이펙트와 상태 변화를 명확하게 분리하는데, 이 부분도 장점이라고 생각했습니다.<br>
 
-TCA를 사용하면서 제일 어려웠던 부분은 네비게이션이었던 것 같습니다. <br>네비게이션을 상태 기반으로 관리한다는 점이 저에게는 생소하게 느껴졌습니다. <br>
+TCA를 사용하면서 제일 어려웠던 부분은 네비게이션이었던 것 같습니다. <br>상태 기반으로 관리한다는 점이 저에게는 생소하게 느껴졌습니다. <br>
 
 ```swift
 if let store = store.scope(state: \.destination?.notification, action: \.scope.notification) {
@@ -104,7 +104,7 @@ if let store = store.scope(state: \.destination?.notification, action: \.scope.n
 
 <br>
 
-하지만 적용해보니 장점도 느껴졌습니다. <br>저는 TCA tutorials에서 제안한대로 Destination으로 상태를 관리했는데, 이렇게 하니 네비게이션 관리 포인트가 한 곳에 집중된 효과를 얻을 수 있었습니다.<br>
+하지만 적용해보니 장점도 느껴졌습니다. <br>저는 Destination으로 상태를 관리했는데, 이렇게 하니 관리해야 할 상태가 한 곳에 집중된 효과를 얻을 수 있었습니다.<br>
 저는 swift-navigation을 사용해서 present 로직을 구현했습니다.<br>
 (swift-navigation, swift-dependencies 둘 다 point-free에서 TCA와 함께 제공하는 라이브러리입니다.)
 
@@ -120,7 +120,7 @@ present(item: $store.scope(state: \.destination?.notification, action: \.scope.n
 
 Reducer를 모두 구현한 뒤에는 테스트 코드를 작성했습니다. <br>
 캐시를 구현할 때 테스트 코드를 작성했었는데, 구현을 바꾸게 되더라도 핵심 로직이 잘 동작하는지 쉽게 확인할 수 있어 유용했던 기억이 있습니다. <br>
-따라서 TCA가 제공하는 기능을 이용해 Reducer 플로우를 테스트하기로 했습니다.<br>
+따라서 TCA가 제공하는 기능을 이용해 플로우를 테스트하기로 했습니다.<br>
 
 ```swift
 @Test
