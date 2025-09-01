@@ -123,7 +123,7 @@ https://github.com/user-attachments/assets/9c96e10f-d3f0-4466-837d-15c682d33011
 
 <img src="https://github.com/user-attachments/assets/00eb5fc0-c596-4810-adac-21c9d5761b04" width=600>
 
-캐싱 결과 스크롤 Hitch ratio는 16.67ms로, 유의미하게 스크롤 성능이 개선된 점을 확인할 수 있었습니다.
+캐싱 결과 스크롤 Hitch ratio는 16.67ms로, 스크롤 성능이 개선된 점을 확인할 수 있었습니다.
 
 <br>
 
@@ -298,4 +298,8 @@ https://github.com/user-attachments/assets/c153adf2-83a1-4a96-9370-ce7671d91566
 CPU Usage를 확인해보면 CPU 사용량 또한 감소한 것을 확인할 수 있었습니다.<br>
 
 ![image](https://github.com/user-attachments/assets/116d5694-7a0a-4b33-85f5-33691e6f264a)
-결과적으로 hitch ratio를 16.67ms로 유지하면서도 이미지를 빠르게 보여줄 수 있게 되었습니다.
+
+
+<img width="406" height="184" alt="image" src="https://github.com/user-attachments/assets/795b5477-170a-4f88-b3f1-fbb9e55bedd7" />
+
+6.5s 동안 hitch rate는 Hitch Rate (%) = (총 Hitch Time / 전체 측정 구간) × 100로 계산하여 1.2% 정도로 측정되었습니다.
